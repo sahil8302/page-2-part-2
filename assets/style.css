@@ -1,0 +1,431 @@
+@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+section {
+    background-image: url(../assets/images/jungle-background-forest-nature-scene-futuristic-generative-ai\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+.min-100vh {
+    min-height: 100vh;
+}
+
+main.container {
+    max-width: 1140px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+main.row {
+    display: flex;
+    padding-left: -12px;
+    padding-right: -12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    height: 100px;
+    margin: auto;
+    padding-top: 24px;
+    background: linear-gradient(180deg, #000000 36.19%, rgba(0, 0, 0, 0) 100%);
+
+}
+
+
+.nav-link {
+    width: 100%;
+    padding-right: 12px;
+    height: 100px;
+    display: flex;
+    justify-content: flex-end;
+    column-gap: 46px;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+.navlinks a {
+    display: flex;
+    font-family: Fira Sans sans-serif;
+    
+}
+
+a {
+   color: #FFFFFF;
+
+}
+
+a:hover{
+    color:#fff;
+}
+
+.social-icon {
+    display: flex;
+    column-gap: 12px;
+}
+
+.icon {
+    display: flex;
+    width: 32px;
+    height: 32px;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    border-radius: 50%;
+    box-sizing: border-box;
+    border: 1px solid white;
+}
+
+.buy-now {
+    text-wrap: nowrap;
+    height: 51px;
+    opacity: 1;
+    padding-top: 14px;
+    padding-right: 32px;
+    padding-bottom: 14px;
+    padding-left: 32px;
+    gap: 10px;
+    border-radius: 36px;
+    background-color: rgba(255, 194, 10, 1);
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: rgba(255, 255, 255, 1);
+    border: none;
+    font-family: Dela Gothic One;
+
+
+}
+
+button {
+    padding: top 25px;
+}
+
+
+.container{
+    width: 100%;
+    max-width: 1140px;
+    padding-left: 12px;
+    padding-right: 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+.row{
+     display: flex;
+    padding-left: -12px;
+    padding-right: -12px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.col-6{
+    display: flex;
+    width: 60%;
+    height: 80vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    
+    
+}
+
+.menu-links{
+    display: flex;
+    width: 100%;
+}
+
+.col-4{
+    display: flex;
+    width: 40%;
+    height: 80vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    
+    
+}
+
+.text-colour{
+color: #3B945E;
+;
+
+}
+
+.text-info{
+    margin-left: 12px;
+
+background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.01) 85.54%, rgba(255, 255, 255, 0) 100%);
+backdrop-filter: blur(3px);
+
+
+}
+
+.col-8 h1{
+    color: white;
+    font-family: Exo 2;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+line-height: 100%;
+letter-spacing: 0%;
+padding-bottom: 12px;
+
+
+}
+
+.col-8 h6{
+    color: white;
+    font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0%;
+padding-bottom: 8px;
+
+}
+
+.col-8 p{
+    color: white;
+    font-family: Fira Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0%;
+}
+
+
+
+
+
+@media (max-width: 1061px) {
+
+
+    label[for='menu-icon'] {
+    display: flex;
+        width: 30px;
+        height: 25px;
+        flex-direction: column;
+        justify-content: space-between;
+        cursor: pointer;
+        margin-top: 13px;
+        z-index: 10;
+        position: relative;
+        
+        
+        
+    }
+
+    label[for='menu-icon']>span {
+        width: 100%;
+        height: 5px;
+        background-color: red;
+        border-radius: 2px;
+        transition: all 150ms linear;
+    }
+        
+    header {
+    
+        height: auto;
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+
+
+
+    .menu-links {
+        position: fixed;
+        background-color: #00000042;
+        backdrop-filter: blur(10px);
+        height: 100%;
+        width: 100%;
+        right: -100%;
+        top: 0;
+        display: none;
+        justify-content: center;
+        z-index: 2;
+
+     
+
+    }
+
+    .menu-links.active{
+      display: flex;
+      right: 0;
+     
+    }
+
+
+    .nav-link{
+        flex-direction: column;
+        row-gap: 46px;
+        height: auto;
+        padding: 0;
+        justify-content: center;
+        align-items: center;
+        padding-top: 100px;
+    }
+
+    
+
+    .buy-now {
+        width: 100%;
+        margin-top: 12px;
+        max-width: 120px;
+        padding: 12px 0;
+        font-size: 14px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        z-index: 2;
+    }
+
+    .row {
+        flex-direction: column;
+        padding-left: 0;
+        padding-right: 0;
+        
+    }
+
+
+    .col-8, .col-4 {
+        width: 100%;
+        height: auto;
+        padding: 0 12px;
+    }
+
+    .col-8 h1 {
+        font-size: 40px;
+        line-height: 1.2;
+    }
+
+    .col-8 h6 {
+        font-size: 14px;
+    }
+
+    .col-8 p {
+        font-size: 14px;
+    }
+
+    .text-info {
+        margin-left: 0 0;
+        text-align: center;
+    }
+
+     img{
+        margin-top: 15px;
+        z-index: 3;
+    }
+
+    .img img {
+        width: 100%;
+        height: auto;
+        height: 400px;
+        max-width: 400px;
+        display: block;
+    }
+
+    label[for='menu-icon']{
+    display: flex;
+    right: 0;
+    
+    
+}
+
+
+
+
+input[id="menu-icon"]:checked~label[for='menu-icon']>span {
+        position: absolute;
+        transition: all 150ms linear;
+    }
+
+    input[id="menu-icon"]:checked~label[for='menu-icon'] {
+        justify-content: center;
+    }
+
+    input[id="menu-icon"]:checked~label[for='menu-icon']>span:first-child {
+        rotate: 40deg;
+    }
+    input[id="menu-icon"]:checked~label[for='menu-icon']>span:nth-child(2) {
+        transform: translateX(-40px);
+        opacity: 0;
+    }
+
+    input[id="menu-icon"]:checked~label[for='menu-icon']>span:last-child {
+        rotate: -40deg;}
+    
+    }
+
+@media (max-width: 585px) {
+    header {
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    
+    .buy-now {
+        margin-top: 12px;
+        width: 100%;
+        max-width: 120px;
+        padding: 12px 0;
+        font-size: 14px;
+    }
+
+    .col-8 h1 {
+        font-size: 28px;
+    }
+
+    .col-8 h6 {
+        font-size: 12px;
+    }
+
+    .col-8 p {
+        font-size: 12px;
+    }
+
+     img{
+        margin-top: 15px;
+    }
+
+    .img img {
+        width: 100%;
+        height: auto;
+        height: 400px;
+        max-width: 400px;
+        display: block;
+    }
+
+}
+
+
+
